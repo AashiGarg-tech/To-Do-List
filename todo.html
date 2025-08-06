@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do App</title>
+    <link rel="stylesheet" href="todostyle.css">
+</head>
+
+<body>
+    <h1>To-Do App</h1>
+    <div id="todo_app">
+        <div id="top">
+            <input type="text" id="content" placeholder="Enter Task" />
+            <select id="priority" name="priority">
+                <option value="low" id="priority-low">Low</option>
+                <option value="medium" id="priority-medium">Medium</option>
+                <option value="high" id="priority-high">High</option>
+            </select>
+            <button id="add">Add</button>
+        </div><br>
+        <div id="tasks">
+            <p id="noTasks">No tasks yet</p>
+        </div>
+        <br>
+        <div id="sort">
+            <button id="all">All</button>
+            <button id="pending">Pending</button>
+            <button id="completed">Completed</button>
+        </div>
+        <div id="details">
+            Total: <span id="total_det">0</span>|
+            Pending: <span id="pending_det">0</span>|
+            Completed: <span id="completed_det">0</span>|
+            Completion (%): <span id="completion_det">0</span>
+        </div>
+    </div>
+</body>
+<script src="todo.js"></script>
+
+</html>

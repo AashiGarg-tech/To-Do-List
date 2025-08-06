@@ -1,0 +1,125 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    margin: 0;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+  /* justify-content: center; */
+    align-items: center;
+    background: linear-gradient(90deg, #63a4fe,#b6ccea);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+    text-align: center;
+    width: 100vw;
+}
+#todo_app{
+    width: 90vw;
+    max-width: 750px;
+    min-width: 100px;
+    /* margin: 20px; */
+    padding: 25px;
+    background-color:aliceblue;
+    border-radius: 20px;
+    box-shadow: 0px 2px 5px gray;
+}
+#top,#sort{
+    display:flex;
+    justify-content: space-between;
+
+}
+#priority{
+    border: 1px solid gray;
+    border-radius: 3px;
+}
+#details{
+    padding-top: 20px;
+
+}
+button{
+    font-size: 16px;
+    padding: 7px;
+    border-radius: 10px;
+    background-color: rgb(157, 203, 244);
+    border: 2px solid rgb(105, 185, 255);
+    transition: all 0.3s;
+}
+button:hover{
+    background-color: rgb(105, 185, 255);
+    color: white;
+}
+button:active{
+    transform: scale(0.95);
+}
+#details{
+    font-size: 12px;
+}
+input{
+    width:50%;
+    font-size: 14px;
+}
+select{
+    font-size: 16px;
+    border: 1px solid white;
+    background-color: white;
+}
+.newItem{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+    margin:5px
+}
+.newText{
+    grid-column: span 2;
+        width:100%;
+        flex: 1;
+        /* min-width: 0;                  
+        max-width: 100%; */
+        overflow-wrap: break-word;     /* Good for breaking long words */
+        white-space: normal;           /* Allows wrapping */
+}
+.reTask{
+    grid-column: span 2;
+    width:100%;
+}
+.checkBox{
+    /* margin-right: auto; */
+    width: 30px;
+    height: 30px;
+    accent-color: green;
+}
+#priority-low{
+    color: green;
+}
+#priority-medium{
+    color: rgb(255, 179, 0);
+}
+#priority-high{
+    color: red;
+}
+@media (max-width: 458px) {
+    .newItem {
+        /* display: grid; */
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .newText, .reTask{
+        grid-column: span 2;
+        width:100%;
+    }
+}
+@media (min-width: 600px){
+    .newItem{
+        grid-template-columns: repeat(7, 1fr);
+    }
+    .newText, .reTask{
+        grid-column: span 3;
+        width:100%;
+    }
+}
